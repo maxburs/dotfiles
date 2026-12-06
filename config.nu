@@ -43,7 +43,9 @@ use std/util "path add"
 const NU_LIB_DIRS = $NU_LIB_DIRS ++ [($workspace_path | path join 'home-assistant/nu-lib-dir')]
 
 $env.config.show_banner = false
-$env.config.buffer_editor = ['code' '--wait']
+$env.config.status_line.enable = false
+# Ctrl+O and `config nu`/`config env`; --goto opens Ctrl+O's buffer at the cursor.
+$env.config.buffer_editor = ['code' '--wait' '--goto' '{file}:{line}:{col}']
 
 # Rust/Cargo, if installed. Sourcing a missing file is a parse error that would
 # skip this whole config; `source null` is a no-op.

@@ -18,6 +18,8 @@ xcode-select --install
 # Use git-credential-manager instead
 # git config --global credential.helper osxkeychain
 
+# ln -s ~/workspace/dotfiles/.zshrc ~/.zshrc
+
 git config --global core.editor "code --wait"
 
 # Show hidden files in finder
