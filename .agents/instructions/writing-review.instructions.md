@@ -1,12 +1,14 @@
 ---
-description: "Use when writing or revising durable writing: PR descriptions and Markdown docs for a repo, wiki, or notes."
+description: "Use before showing me any draft that people will read after this session: PR descriptions, code comments, Markdown for a repo, wiki or my notes, and emails, messages or bug reports for me to send. Applies even when another skill does the writing."
 ---
 
 # Writing
 
 A durable document is anything people will read after this session ends: a PR
-description, code comments, or a Markdown doc in a repo, a wiki, or my notes.
-Chat replies and scratch notes such as plans or to-do lists don't count.
+description, code comments, a Markdown doc in a repo, a wiki or my notes, or an
+email, message or bug report you draft for me to send. It counts even inside a
+chat reply, and when another skill (such as `not-our-fault-e2e`) has you write
+it. Your own chat replies and scratch notes such as plans or to-do lists don't.
 
 Have a fresh reader critique or revise it's prose and content:
 
@@ -26,3 +28,6 @@ Have a fresh reader critique or revise it's prose and content:
    Stop early if you reject the remaining points.
 
 Skip this for trivial edits like typo fixes.
+
+When you show me the draft, say how many review rounds it had, or why you
+skipped review.
