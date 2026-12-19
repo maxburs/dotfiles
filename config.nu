@@ -58,11 +58,13 @@ path add /usr/local/bin /opt/homebrew/bin
 use ./nix/nix-env.nu load-nix-env
 try { load-nix-env } catch { |err| print -e $err.rendered }
 
-# render-press: save its Nushell module where Nushell autoloads it after this
-# file, once render is on PATH.
+# render-press: save its Nushell module where `use render *` finds it, and
+# autoload it after this file, once render is on PATH.
 if (which render | is-not-empty) {
+  mkdir ($nu.default-config-dir | path join scripts render)
+  render init nu | save -f ($nu.default-config-dir | path join scripts render mod.nu)
   mkdir ($nu.data-dir | path join vendor autoload)
-  render init nu | save -f ($nu.data-dir | path join vendor autoload render.nu)
+  'use render *' | save -f ($nu.data-dir | path join vendor autoload render.nu)
 }
 
 # Prompt: the current folder (~ at home), then non-zero exit codes
