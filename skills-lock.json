@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "render-press": {
+      "commit": "8510b9be087aec799c73e58d05ae8b574642fed9",
+      "computedHash": "9b3b66de1805b965256b160a2c5f1f5157b3969155a7cb3d85dd21edc9bd451d",
+      "skillPath": "skills/render-press/SKILL.md",
+      "source": "maxburs/render-press",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

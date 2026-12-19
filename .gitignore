@@ -1,3 +1,7 @@
 # Written by `npx skills add -g` and `gh skill install`. It only records what's
 # installed; it can't restore skills on a new machine.
 /.agents/.skill-lock.json
+
+# skills:start
+/.agents/skills/render-press
+# skills:end
