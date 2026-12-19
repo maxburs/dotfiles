@@ -1,2 +1,5 @@
 # Config for `npx skills` 1.11.0+: ignore installed skills, but commit skills-lock.json.
 gitignore: always
+agents:
+  exclude:
+    - claude-code
