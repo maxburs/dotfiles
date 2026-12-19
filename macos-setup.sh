@@ -50,3 +50,6 @@ nu -c '
     $"\n($line)\n" | save --append $cfg
   }
 '
+
+# Packages from flake.nix, after installing Nix (https://docs.determinate.systems)
+nix profile add ~/workspace/dotfiles
