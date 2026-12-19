@@ -7,6 +7,7 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+  "$schema": "zed://schemas/settings.json",
   "cli_default_open_behavior": "new_window",
   "bottom_dock_layout": "contained",
   "format_on_save": "on",
@@ -58,14 +59,14 @@
         "provider": "copilot_chat",
         "model": "claude-opus-5.5",
         "enable_thinking": true,
-        "effort": "max"
+        "effort": "max",
       },
       {
         "provider": "copilot_chat",
         "model": "gpt-6-astra",
         "enable_thinking": true,
-        "effort": "high"
-      }
+        "effort": "high",
+      },
     ],
     "model_parameters": [],
   },

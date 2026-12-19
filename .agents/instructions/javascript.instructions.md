@@ -13,3 +13,4 @@ Repo-specific guidance trumps these instructions
 - Types used in exported declarations’ public signatures should also be exported
 - No need to use `Set` with a small number of items—`Array.prototype.includes()` will be faster and let us avoid writing `new Set()`
 - Guard expected and impossible (bug) conditions separately: handle expected ones normally (e.g., early `return`), but check impossible ones with `assert()`—falling back to `throw` only if no assert function is available
+- Prefer placing declarations (functions, variables, types) before they're used. For example, declare utility code above its consumers rather than at the bottom of the file
