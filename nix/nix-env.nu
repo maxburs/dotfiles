@@ -41,7 +41,7 @@ const ENV_SNAPSHOT_SEP = "\u{0}\u{0}SEP\u{0}\u{0}"
 
 # Variables bash maintains itself; they are never imported or removed.
 # - PWD/OLDPWD: a script that `cd`s must not move Nushell, and load-env
-#   rejects PWD outright ("PWD cannot be set manually").
+#   rejects PWD outright ("'PWD' cannot be changed manually.").
 # - SHLVL/_: bash rewrites these per process and per command; bash >= 5.1
 #   even decrements SHLVL when it runs the last command of a -c string
 #   without forking.
@@ -182,15 +182,12 @@ export def --env load-nix-env [
         | reduce --fold {} { |kv, acc| $acc | insert $kv.key $kv.value }
     )
 
-    # Nushell keeps PATH as a list. It also expands `~` in PATH entries when
-    # passing PATH to bash, so such entries come back expanded whenever the
-    # script changes PATH. nix.sh, unlike nix-daemon.sh, has no source guard:
-    # loading it again prepends duplicate entries, just as in bash.
-    load-env (if "PATH" in $updates {
-        $updates | update PATH { split row (char esep) }
-    } else {
-        $updates
-    })
+    # Nushell keeps PATH as a list, and load-env splits a string PATH itself
+    # (0.117+). Nushell expands `~` in PATH entries when passing PATH to bash,
+    # so such entries come back expanded whenever the script changes PATH.
+    # nix.sh, unlike nix-daemon.sh, has no source guard: loading it again
+    # prepends duplicate entries, just as in bash.
+    load-env $updates
 
     # Variables the script unset. Both snapshots come from the same bash
     # process, so a key present before and absent after was genuinely unset.

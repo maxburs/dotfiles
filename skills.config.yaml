@@ -1,0 +1,2 @@
+# Config for `npx skills`: ignore installed skills, but commit skills-lock.json.
+gitignore: always

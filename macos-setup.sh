@@ -10,12 +10,15 @@ xcode-select --install
 # ln ./.gitconfig ~/.gitconfig
 
 # ln ./.default-npm-packages ~/.default-npm-packages
+# ln -s ('./.agents' | path expand) ~/.agents
 
 # mkdir -p ~/.config/zed
 # ln ./zed-settings.json ~/.config/zed/settings.json
 
 # Use git-credential-manager instead
 # git config --global credential.helper osxkeychain
+
+# ln -s ~/workspace/dotfiles/.zshrc ~/.zshrc
 
 git config --global core.editor "code --wait"
 
