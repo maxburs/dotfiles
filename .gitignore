@@ -3,5 +3,7 @@
 /.agents/.skill-lock.json
 
 # skills:start
+/.agents/skills/grill-me
+/.agents/skills/grilling
 /.agents/skills/render-press
 # skills:end
