@@ -37,11 +37,11 @@
         "nixpkgs": "nixpkgs_2"
       },
       "locked": {
-        "lastModified": 1797660916,
-        "narHash": "sha256-Ai/OeQ7mKmGFm0vaO9JjCqhQsRNIJE0Rq9qJ9b6q9+8=",
+        "lastModified": 1797835510,
+        "narHash": "sha256-pu3BPnFo1YkzLsyqcM8UFthDE2+U9fH8euaDQ6xPHxI=",
         "owner": "maxburs",
         "repo": "render-press",
-        "rev": "8c603663d95d6df9889262c523644a639498535c",
+        "rev": "b7ba2d62cf1c775b76f155cb357f4e3208edc194",
         "type": "github"
       },
       "original": {
