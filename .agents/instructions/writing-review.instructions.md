@@ -4,30 +4,29 @@ description: "Use before showing me any draft that people will read after this s
 
 # Writing
 
-A durable document is anything people will read after this session ends: a PR
-description, code comments, a Markdown doc in a repo, a wiki or my notes, or an
-email, message or bug report you draft for me to send. It counts even inside a
-chat reply, and when another skill (such as `not-our-fault-e2e`) has you write
-it. Your own chat replies and scratch notes such as plans or to-do lists don't.
-
-Have a fresh reader critique or revise it's prose and content:
+Before you commit, post or show me text that people will read after this
+session, have a fresh reader critique or revise its prose and content. That
+includes drafts in chat replies and drafts another skill has you write, but not
+your own chat replies or scratch notes, such as plans or to-do lists. Skip
+review for trivial edits like typo fixes.
 
 1. Gather the facts and write the draft yourself. If the document already
    exists, start from its current text and keep my wording unless it's wrong—or
    I've asked you to change it.
-2. Start a background subagent on `gemini-4-carbon`. Paste into its prompt the
-   draft, the source it describes (diff, work items; excerpt what's long), who
-   will read it, and any preferences I've stated for that kind of document.
-3. Gemini can re-write or suggest edits. Tell it to use no tools, not even for a
-   repo's required reading, and to ask you about claims it can't check.
-4. Apply the points you agree with, and check every factual change, including
+2. Start a background subagent on `gemini-4-carbon`. Paste into one
+   prompt all of the task's drafts, the sources they describe (diff, work items;
+   excerpt what's long), who will read them, and my preferences for each kind
+   of document. Before sending, check that the prompt holds the actual drafts
+   and sources, not placeholders or file paths. Tell the subagent to use no
+   tools, not even for a repo's required reading, and to ask you about claims
+   it can't check.
+3. Apply the points you agree with, and check every factual change, including
    deletions, against the source. Look up its questions there too; fix what's
    wrong, and answer in the draft what readers would also ask.
-5. Review at most 3 times, with lower limits for less importing writing. For
-   another round, send the same subagent the revised draft and your answers.
-   Stop early if you reject the remaining points.
+4. Review again only if the content changed, not just the wording: send the
+   same subagent the revised draft and your answers. Stop after 3 rounds for
+   designs, specs and research, and 2 for anything else.
 
-Skip this for trivial edits like typo fixes.
-
-When you show me the draft, say how many review rounds it had, or why you
-skipped review.
+While it reviews, carry on with the rest of the task, if any. Finish the review
+before you commit, post or show me the draft, then tell me how many rounds it
+had, or why you skipped review.
