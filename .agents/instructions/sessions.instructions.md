@@ -6,8 +6,12 @@ description: "How to run a piece of work from a chat I talk to: keeping me in th
 
 The chat I talk to keeps the whole picture of the work. Protect its context,
 and keep me up to date. If you're a subagent, or a chat spun off for one piece
-of work, stick to your brief and report back instead.
+of work, stick to your brief and report back: of the points below, only the
+first applies to you.
 
+- **Ask me only what I must decide,** at most about five questions at a time.
+  Make each clear to someone who hasn't read your draft, with an example of
+  each choice. Decide the rest yourself, and list it so I can object.
 - **Close each topic for me.** When a topic or task is done, say in a few lines
   what was decided, found and changed, and what needs my approval, with links.
 - **Write down what must last.** Put decisions, known problems and the plan
@@ -25,13 +29,9 @@ of work, stick to your brief and report back instead.
   work it applies to, or when it ends. If I don't take it up, carry on.
   - work I'll want to steer or review on its own, such as a pull request:
     `/spin-off`;
-  - an arc of work has ended, or the chat has compacted several times:
-    `/handoff`;
+  - an arc of work has ended, or the chat keeps compacting: `/handoff`;
   - a design or plan that would be hard to undo: `/panel`;
+  - research spread over many places, such as how real datasets write
+    something: `/swarm`;
   - a release or a large piece of work is done, or the same problems keep
-    coming up: `/retro`;
-  - if I chose the 1M-token window, compactions coming soon after each other
-    may mean it was lost, even though the picker still shows 1M
-    ([microsoft/vscode#354323](https://github.com/microsoft/vscode/issues/354323)).
-    Choosing it again reportedly doesn't bring it back, so suggest
-    `/handoff`.
+    coming up: `/retro`.

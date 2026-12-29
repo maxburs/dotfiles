@@ -12,6 +12,7 @@ These load in every repo: `~/.agents` links here.
 | Trying another approach without losing this one | `/fork` copies the chat. Both chats then work on the same files. |
 | Reviewing a branch | `/branch-review` |
 | A design or plan that would be hard to undo | `/panel`: fresh Claude, GPT and Gemini reviewers, merged with who found what. |
+| Research spread over many places, such as how real datasets write units | `/swarm`: many small agents with an area each, then a strong one that brings their findings together. |
 | Stress-testing a plan | `/grilling` |
 | A release or a large piece of work is done, or work feels slow | `/retro`: proposes changes to the repo, to these skills and instructions, and to how you work. |
 | An agent suggests one of these | Say yes, type the command, or ignore it. |
@@ -30,8 +31,9 @@ Choosing it again reportedly doesn't help, so use `/handoff`.
     fit. Loads in every chat.
   - `writing-review`: has a fresh reviewer check prose before you see it.
     Loads in every chat.
+  - `agent-files`: keeps files for agents short. Loads only when one is edited.
   - `javascript`, `javascript-testing`, `typescript`: style guides, for those
     files only.
-- **Skills** in [skills/](skills/): `spin-off`, `handoff`, `panel`, `retro`,
-  `branch-review`, `codebase-design` and `find-skills` live here. Skills
-  installed from elsewhere are listed in [../.gitignore](../.gitignore).
+- **Skills** in [skills/](skills/): `spin-off`, `handoff`, `panel`, `swarm`,
+  `retro`, `branch-review`, `codebase-design` and `find-skills` live here.
+  Skills installed from elsewhere are listed in [../.gitignore](../.gitignore).

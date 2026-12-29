@@ -20,8 +20,8 @@ use it for decisions that matter, not routine changes.
    holds no placeholders before sending it.
 2. Start them in the background, in parallel: a fresh instance of the
    strongest Claude, GPT and Gemini models available, unless the user names
-   others. Today that's `claude-opus-5.5`, `gpt-6.3-astra` and
-   `gemini-4-carbon`. Use a read-only agent type unless they need to run
+   others. Today that's `claude-opus-5.6`, `gpt-6.3-astra` and
+   `mai-code-2.1`. Use a read-only agent type unless they need to run
    things, and tell them not to rename the chat.
 3. Do your own pass while they work.
 4. Check each finding against the sources. Drop what doesn't hold, flag what

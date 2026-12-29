@@ -13,7 +13,7 @@ review for trivial edits like typo fixes.
 1. Gather the facts and write the draft yourself. If the document already
    exists, start from its current text and keep my wording unless it's wrong—or
    I've asked you to change it.
-2. Start a background subagent on `gemini-4-carbon`. Paste into one
+2. Start a background subagent on `gemini-4-neon`. Paste into one
    prompt all of the task's drafts, the sources they describe (diff, work items;
    excerpt what's long), who will read them, and my preferences for each kind
    of document. Before sending, check that the prompt holds the actual drafts
